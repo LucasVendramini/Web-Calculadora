@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+    <h1>Calculadora Spring Boot</h1>
+
+    <form th:action="@{/calcular}" method="post">
+
+        <div>
+
+            <label>Valor1</label>
+            <input type="text" name="valor1" placeholder="Ex: 45.50">
+
+        </div>
+
+        <div>
+
+            <label>Valor2</label>
+            <input type="text" name="valor2" placeholder="Ex: 45.50">
+
+        </div>
+
+        <fieldset>
+
+            <legend>Escolha uma Operação</legend>
+
+            <label><input type="radio" name="operacao" value="soma">Soma</label>
+            <label><input type="radio" name="operacao" value="subtracao">Subtração</label>
+            <label><input type="radio" name="operacao" value="multiplicacao">Multiplicação</label>
+            <label><input type="radio" name="operacao" value="divisao">Divisão</label>
+
+        </fieldset>
+
+        <button type="submit">Calcular</button>
+
+    </form>
+
+</body>
+</html>
